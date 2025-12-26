@@ -1408,7 +1408,7 @@ body {
   .header-navigation_info button {
     margin-left: -150px;
   }
-
+  
   .home-page {
     width: 470px;
   }
@@ -1427,10 +1427,77 @@ body {
     flex-direction: column;
     justify-content: flex-start;
     position: relative;
-    left: ;
+    left: -150px;
+  }
+
+  .dog-right {
+    display: none;
+  }
+
+  .walpapers {
+    max-width: 500px;
+    margin-left: -50px;
+
   }
 
 
+  .walpaper-title h1 {
+    margin-right: 90px;
+    position: relative;
+    right: 90px;
+  }
+  .incomes-section {
+    margin-left: -200px;
+    gap: 50px;
+    flex-direction: column;
+    height: auto;
+    padding-bottom: 50px;
+  }
+
+  .incomes-right {
+    margin-left: 100px;
+  }
+
+  .donate-section {
+    width: 50px;
+    margin-left: -100px;
+  }
+
+  .donate-section h1 {
+    font-size: 25px;
+    width: 390px;
+    margin-left: -200px;
+  }
+
+  .news-cards {
+    width: 50%;
+  }
+
+  .day-date {
+    width: 390px;
+    flex-direction: column;
+    
+    
+  }
+
+  .days {
+    flex-direction: column;
+    
+  }
+
+  .day-text h1 {
+    display: none;
+    font-size: 20px;
+  }
+
+  .day-indicator .indicator {
+    display: none;
+  }
+
+  .footer-section {
+    flex-direction: column;
+    height: auto;
+  }
 }
 
 
